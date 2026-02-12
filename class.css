@@ -1,0 +1,36 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+img{
+    height: 40px;
+    width: 40px;
+}
+header{
+    background-color: aqua;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+div{
+    display: flex;
+   padding: 10px;
+}
+
+div h1{
+    margin-right: 30px;
+}
+nav ul li{
+    display: inline-block;
+    padding: 20px;
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bolder;
+    text-align: center;
+}

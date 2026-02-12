@@ -1,0 +1,22 @@
+*{
+    margin: 0px;
+    padding: opx;
+}
+
+.box{
+    border: 5px solid brown;
+    border-top: dotted blue;
+    border-bottom: dashed green;
+    margin: 20px;
+    padding: 40px;
+    text-align: center;
+    color: rgb(117, 27, 158);
+    font-size: 30px;
+    font-weight: bolder;
+    border-radius: 30px;
+}
+.box:hover{
+    background-color: aqua;
+    color: azure;
+    transition: 0.5s;
+}
